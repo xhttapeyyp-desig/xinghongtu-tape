@@ -21,6 +21,12 @@
 - ESD tape for PCB assembly: https://www.xhtpi.com/new/esd-tape-for-pcb-assembly.html
 - FAQ: https://www.xhtpi.com/Faq.html
 
+## Inside Our Factory
+
+![Xinghongtu front desk at Shenzhen tape factory](https://www.xhtpi.com/Uploads/image/20261217/20261217095405_26238.webp)
+
+Real photos from our Shenzhen plant — sample showroom, die-cutting workshop, slitting lines, CCD inspection, 2D measurement, tensile and holding-power testing, warehouse and packing area: https://www.xhtpi.com/About-us.html
+
 ## About
 
 Founded in 2010, Xinghongtu operates a 4,000 sqm factory in Shenzhen with automatic coating and die-cutting lines, supplying electronics manufacturers in North America, Europe and Asia. Custom widths, die-cut shapes and OEM packaging are available.

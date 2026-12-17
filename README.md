@@ -1,6 +1,6 @@
 # Xinghongtu Tape — PI / Kapton Tape, ESD Tape & Custom Die-Cutting Manufacturer
 
-**Shenzhen Xinghongtu Electronic Materials Co., Ltd.** (est. 2010, Shenzhen, China; Hong Kong trading hub) manufactures industrial adhesive tapes and custom die-cut parts for electronics manufacturing.
+**Shenzhen Xinghongtu Electronic Materials Co., Ltd.** (est. 2010, Shenzhen, China) manufactures industrial adhesive tapes and custom die-cut parts for electronics manufacturing.
 
 - Website: https://www.xhtpi.com
 - Email: sujlin@xhttape.com
